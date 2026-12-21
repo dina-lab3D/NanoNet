@@ -27,9 +27,10 @@ How to run NanoNet locally:
     1. Clone the git repository : git clone "https://github.com/dina-lab3D/NanoNet"
     2. Make sure you have the following libraries installed in your environment:
 
-            - numpy
-            - tensorflow (2.4.0 or higher)
-            - Bio
+            - numpy (2.5.5)
+            - tf_keras (2.22.0)
+            - biopython (1.89)
+            - tqdm (4.70.2)
             - modeller (optional, only if you want to reconstruct the side chains using modeller, requires license - https://salilab.org/modeller/)
 
     3. If you want to reconstruct the side chains using Scwrl4, make sure you have it installed on your computer (requires license - http://dunbrack.fccc.edu/SCWRL3.php/).
